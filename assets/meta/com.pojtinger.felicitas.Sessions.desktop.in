@@ -5,6 +5,7 @@ Name=Sessions
 Comment=Focus with timed work intervals
 Exec=sessions
 Icon=com.pojtinger.felicitas.Sessions
+DBusActivatable=true
 Categories=Office;Utility;
 # Extra keywords that can be used to search for Sessions
 # TRANSLATORS: Search terms to find this application.
